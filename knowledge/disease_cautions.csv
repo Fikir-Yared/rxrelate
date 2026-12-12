@@ -1,0 +1,52 @@
+drug,condition,severity,note,source
+ibuprofen,c_heart_failure,major,NSAIDs cause sodium/water retention and precipitate HF admissions,ACC/AHA HF guideline; Beers 2023
+diclofenac,c_heart_failure,major,NSAIDs cause sodium/water retention and precipitate HF admissions,ACC/AHA HF guideline; Beers 2023
+naproxen,c_heart_failure,major,NSAIDs cause sodium/water retention and precipitate HF admissions,ACC/AHA HF guideline; Beers 2023
+celecoxib,c_heart_failure,major,NSAIDs cause sodium/water retention and precipitate HF admissions,ACC/AHA HF guideline
+pioglitazone,c_heart_failure,critical,Thiazolidinediones cause fluid retention (boxed warning; contraindicated in NYHA III-IV),Actos label
+diltiazem,c_heart_failure,major,Negative inotrope; avoid in HF with reduced ejection fraction,ACC/AHA HF guideline
+verapamil,c_heart_failure,major,Negative inotrope; avoid in HF with reduced ejection fraction,ACC/AHA HF guideline
+ibuprofen,c_ckd,major,NSAIDs reduce renal perfusion and accelerate CKD,KDIGO 2024; Beers 2023
+diclofenac,c_ckd,major,NSAIDs reduce renal perfusion and accelerate CKD,KDIGO 2024
+naproxen,c_ckd,major,NSAIDs reduce renal perfusion and accelerate CKD,KDIGO 2024
+celecoxib,c_ckd,major,NSAIDs reduce renal perfusion and accelerate CKD,KDIGO 2024
+metformin,c_ckd,moderate,Reduce dose at eGFR 30-45; contraindicated below 30 (lactic acidosis),Glucophage label
+nitrofurantoin,c_ckd,major,Ineffective and toxic when eGFR < 30,Beers 2023
+dabigatran,c_ckd,major,Renally cleared (80%); accumulates and raises bleeding risk,Pradaxa label
+lithium,c_ckd,major,Renally cleared narrow-therapeutic-index drug,Lithium label
+digoxin,c_ckd,moderate,Renally cleared; reduce dose,Lanoxin label
+gabapentin,c_ckd,moderate,Renally cleared; reduce dose to avoid sedation,Neurontin label
+pregabalin,c_ckd,moderate,Renally cleared; reduce dose,Lyrica label
+colchicine,c_ckd,moderate,Reduce dose; toxicity risk,Colcrys label
+morphine,c_ckd,moderate,Active metabolites accumulate,Beers 2023
+propranolol,c_asthma,critical,Non-selective beta-blockade can trigger severe bronchospasm,GINA; product label
+carvedilol,c_asthma,major,Non-selective beta-blockade can trigger bronchospasm,Coreg label
+metoprolol,c_asthma,minor,Cardioselective; usually tolerated at low dose,GINA
+bisoprolol,c_asthma,minor,Cardioselective; usually tolerated at low dose,GINA
+ibuprofen,c_peptic_ulcer,major,NSAIDs cause ulcers and GI bleeding,Beers 2023
+diclofenac,c_peptic_ulcer,major,NSAIDs cause ulcers and GI bleeding,Beers 2023
+naproxen,c_peptic_ulcer,major,NSAIDs cause ulcers and GI bleeding,Beers 2023
+aspirin,c_peptic_ulcer,moderate,Antiplatelet + mucosal injury,Beers 2023
+prednisolone,c_peptic_ulcer,moderate,Raises ulcer risk especially with NSAIDs,Product label
+ibuprofen,c_hypertension,moderate,NSAIDs raise blood pressure and blunt antihypertensives,NSAID class labelling
+naproxen,c_hypertension,moderate,NSAIDs raise blood pressure and blunt antihypertensives,NSAID class labelling
+diclofenac,c_hypertension,moderate,NSAIDs raise blood pressure and blunt antihypertensives,NSAID class labelling
+pseudoephedrine,c_hypertension,moderate,Sympathomimetic raises blood pressure,Product label
+pseudoephedrine,c_bph,moderate,Alpha-agonism tightens the bladder neck; urinary retention,Product label
+hydrochlorothiazide,c_gout,moderate,Raises serum urate; precipitates gout,Product label
+indapamide,c_gout,moderate,Raises serum urate; precipitates gout,Product label
+furosemide,c_gout,moderate,Raises serum urate; precipitates gout,Product label
+prednisolone,c_t2d,moderate,Raises blood glucose,Product label
+quetiapine,c_t2d,moderate,Metabolic adverse effects,Seroquel label
+olanzapine,c_t2d,moderate,Metabolic adverse effects,Zyprexa label
+metoclopramide,c_parkinsonism,critical,Dopamine D2 blockade worsens Parkinson's disease,Beers 2023
+haloperidol,c_parkinsonism,critical,Dopamine D2 blockade worsens Parkinson's disease,Beers 2023
+risperidone,c_parkinsonism,major,Dopamine D2 blockade worsens Parkinson's disease,Beers 2023
+olanzapine,c_parkinsonism,major,Dopamine D2 blockade worsens Parkinson's disease,Beers 2023
+haloperidol,c_dementia,major,Antipsychotics increase stroke and death in dementia (boxed warning),FDA boxed warning
+quetiapine,c_dementia,major,Antipsychotics increase stroke and death in dementia (boxed warning),FDA boxed warning
+risperidone,c_dementia,major,Antipsychotics increase stroke and death in dementia (boxed warning),FDA boxed warning
+olanzapine,c_dementia,major,Antipsychotics increase stroke and death in dementia (boxed warning),FDA boxed warning
+prednisolone,c_osteoporosis,moderate,Glucocorticoid-induced bone loss,Product label
+bupropion,c_epilepsy,major,Lowers seizure threshold (contraindicated in seizure disorder),Wellbutrin label
+tramadol,c_epilepsy,major,Lowers seizure threshold,Ultram label

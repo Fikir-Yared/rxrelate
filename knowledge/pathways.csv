@@ -1,0 +1,13 @@
+id,name,kind,description
+CYP3A4,CYP3A4,enzyme,Hepatic/intestinal cytochrome P450 3A4; metabolises about half of marketed drugs
+CYP2D6,CYP2D6,enzyme,Cytochrome P450 2D6; activates codeine/tramadol/tamoxifen and clears many CNS and cardiovascular drugs
+CYP2C9,CYP2C9,enzyme,Cytochrome P450 2C9; clears S-warfarin; sulfonylureas; phenytoin and several NSAIDs
+CYP2C19,CYP2C19,enzyme,Cytochrome P450 2C19; activates clopidogrel and clears citalopram/escitalopram and PPIs
+CYP1A2,CYP1A2,enzyme,Cytochrome P450 1A2; clears theophylline/clozapine/duloxetine; induced by tobacco smoke
+PGP,P-glycoprotein (ABCB1),transporter,Efflux transporter in gut/kidney; limits absorption and drives renal/biliary clearance of digoxin/dabigatran/colchicine
+UGT,UGT glucuronidation,enzyme,Phase II glucuronidation (UGT1A4/2B7) that clears lamotrigine
+XO,Xanthine oxidase,enzyme,Inactivates mercaptopurine (the active metabolite of azathioprine)
+RENAL_LI,Renal lithium clearance,renal,Proximal tubular sodium/lithium reabsorption; reduced by thiazides/ACE inhibitors/ARBs/NSAIDs
+RENAL_OAT,Renal tubular secretion (OAT),renal,Organic anion transport in the kidney that eliminates methotrexate
+CHELATION,Oral absorption (cation chelation),absorption,Polyvalent cations (Ca/Fe/Al/Mg) bind some drugs in the gut and block absorption
+ACID,Acid-dependent absorption,absorption,Some drugs need gastric acid to dissolve and be absorbed

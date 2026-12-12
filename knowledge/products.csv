@@ -1,0 +1,19 @@
+id,name,ingredients,aka
+p_panadol_extra,Panadol Extra,paracetamol;caffeine,Panadol Extra Advance
+p_panadol_night,Panadol Night,paracetamol;diphenhydramine,Panadol PM;Tylenol PM
+p_cold_flu,Cold & flu tablet (paracetamol + pseudoephedrine + chlorphenamine),paracetamol;pseudoephedrine;chlorphenamine,Cold and flu;Flu tablets;Night cold
+p_cocodamol,Co-codamol (paracetamol + codeine),paracetamol;codeine,Tylenol with codeine;Tylenol 3;Solpadol
+p_solpadeine,Solpadeine Plus,paracetamol;codeine;caffeine,Solpadeine
+p_nurofen_plus,Nurofen Plus,ibuprofen;codeine,
+p_zaldiar,Tramadol/paracetamol (Zaldiar),tramadol;paracetamol,Ultracet;Zaldiar
+p_augmentin,Co-amoxiclav (Augmentin),amoxicillin;clavulanate,Augmentin;Amoxiclav
+p_hyzaar,Losartan/hydrochlorothiazide (Hyzaar),losartan;hydrochlorothiazide,Cozaar Comp;Hyzaar
+p_codiovan,Valsartan/hydrochlorothiazide (Co-Diovan),valsartan;hydrochlorothiazide,Diovan HCT
+p_exforge,Amlodipine/valsartan (Exforge),amlodipine;valsartan,Exforge
+p_zestoretic,Lisinopril/hydrochlorothiazide (Zestoretic),lisinopril;hydrochlorothiazide,Zestoretic
+p_caduet,Amlodipine/atorvastatin (Caduet),amlodipine;atorvastatin,Caduet
+p_janumet,Sitagliptin/metformin (Janumet),sitagliptin;metformin,Janumet
+p_paxlovid,Paxlovid (nirmatrelvir + ritonavir),nirmatrelvir;ritonavir,Paxlovid
+p_excedrin,Excedrin (paracetamol + aspirin + caffeine),paracetamol;aspirin;caffeine,Excedrin
+p_zyrtec_d,Zyrtec-D (cetirizine + pseudoephedrine),cetirizine;pseudoephedrine,Zyrtec-D
+p_claritin_d,Claritin-D (loratadine + pseudoephedrine),loratadine;pseudoephedrine,Clarinase;Claritin-D

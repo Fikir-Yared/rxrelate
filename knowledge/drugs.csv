@@ -1,0 +1,145 @@
+id,name,classes,aka,prodrug,narrow_ti,efficacy_critical,kind
+simvastatin,Simvastatin,cls_statin,Zocor;Simvor,false,false,false,drug
+atorvastatin,Atorvastatin,cls_statin,Lipitor;Atorva,false,false,false,drug
+rosuvastatin,Rosuvastatin,cls_statin,Crestor,false,false,false,drug
+pravastatin,Pravastatin,cls_statin,Pravachol,false,false,false,drug
+amlodipine,Amlodipine,cls_dhp_ccb,Norvasc;Istin,false,false,false,drug
+nifedipine,Nifedipine,cls_dhp_ccb,Adalat,false,false,false,drug
+diltiazem,Diltiazem,cls_nondhp_ccb,Cardizem;Tildiem,false,false,false,drug
+verapamil,Verapamil,cls_nondhp_ccb,Isoptin;Calan,false,false,false,drug
+lisinopril,Lisinopril,cls_acei,Zestril;Prinivil,false,false,false,drug
+ramipril,Ramipril,cls_acei,Tritace;Altace,false,false,false,drug
+enalapril,Enalapril,cls_acei,Renitec;Vasotec,false,false,false,drug
+perindopril,Perindopril,cls_acei,Coversyl,false,false,false,drug
+losartan,Losartan,cls_arb,Cozaar,false,false,false,drug
+valsartan,Valsartan,cls_arb,Diovan,false,false,false,drug
+candesartan,Candesartan,cls_arb,Atacand,false,false,false,drug
+telmisartan,Telmisartan,cls_arb,Micardis,false,false,false,drug
+hydrochlorothiazide,Hydrochlorothiazide,cls_thiazide,HCTZ,false,false,false,drug
+indapamide,Indapamide,cls_thiazide,Natrilix,false,false,false,drug
+furosemide,Furosemide,cls_loop,Lasix;Frusemide,false,false,false,drug
+spironolactone,Spironolactone,cls_ksparing,Aldactone,false,false,false,drug
+metoprolol,Metoprolol,cls_betablocker,Lopressor;Betaloc;Toprol,false,false,false,drug
+bisoprolol,Bisoprolol,cls_betablocker,Concor;Cardicor,false,false,false,drug
+carvedilol,Carvedilol,cls_betablocker,Coreg;Dilatrend,false,false,false,drug
+propranolol,Propranolol,cls_betablocker,Inderal,false,false,false,drug
+digoxin,Digoxin,cls_glycoside,Lanoxin,false,true,false,drug
+amiodarone,Amiodarone,cls_antiarrhythmic,Cordarone;Pacerone,false,true,false,drug
+isosorbide_mononitrate,Isosorbide mononitrate,cls_nitrate,Imdur;Monis;ISMN,false,false,false,drug
+sildenafil,Sildenafil,cls_pde5,Viagra;Revatio,false,false,false,drug
+warfarin,Warfarin,cls_anticoagulant,Coumadin;Marevan,false,true,true,drug
+apixaban,Apixaban,cls_anticoagulant,Eliquis,false,false,true,drug
+rivaroxaban,Rivaroxaban,cls_anticoagulant,Xarelto,false,false,true,drug
+dabigatran,Dabigatran,cls_anticoagulant,Pradaxa,false,false,true,drug
+clopidogrel,Clopidogrel,cls_antiplatelet,Plavix,true,false,true,drug
+aspirin,Aspirin (low dose),cls_antiplatelet,Aspirin;Acetylsalicylic acid;Aspro;Jusprin;Aspocid,false,false,false,drug
+ticagrelor,Ticagrelor,cls_antiplatelet,Brilinta;Brilique,false,false,true,drug
+metformin,Metformin,cls_biguanide,Glucophage,false,false,false,drug
+gliclazide,Gliclazide,cls_sulfonylurea,Diamicron,false,false,false,drug
+glimepiride,Glimepiride,cls_sulfonylurea,Amaryl,false,false,false,drug
+insulin,Insulin,cls_insulin,Lantus;Novorapid;Insulatard;Humulin,false,true,false,drug
+sitagliptin,Sitagliptin,cls_dpp4,Januvia,false,false,false,drug
+empagliflozin,Empagliflozin,cls_sglt2,Jardiance,false,false,false,drug
+pioglitazone,Pioglitazone,cls_tzd,Actos,false,false,false,drug
+omeprazole,Omeprazole,cls_ppi,Losec;Prilosec;Risek,false,false,false,drug
+esomeprazole,Esomeprazole,cls_ppi,Nexium,false,false,false,drug
+pantoprazole,Pantoprazole,cls_ppi,Protonix;Controloc;Pantoloc,false,false,false,drug
+famotidine,Famotidine,cls_h2ra,Pepcid,false,false,false,drug
+metoclopramide,Metoclopramide,cls_antiemetic,Maxolon;Reglan;Primperan,false,false,false,drug
+domperidone,Domperidone,cls_antiemetic,Motilium,false,false,false,drug
+ondansetron,Ondansetron,cls_antiemetic,Zofran,false,false,false,drug
+loperamide,Loperamide,cls_antidiarrheal,Imodium,false,false,false,drug
+senna,Senna,cls_laxative,Senokot,false,false,false,drug
+lactulose,Lactulose,cls_laxative,Duphalac,false,false,false,drug
+fluoxetine,Fluoxetine,cls_ssri,Prozac,false,false,false,drug
+paroxetine,Paroxetine,cls_ssri,Seroxat;Paxil,false,false,false,drug
+sertraline,Sertraline,cls_ssri,Zoloft;Lustral,false,false,false,drug
+citalopram,Citalopram,cls_ssri,Cipramil;Celexa,false,false,false,drug
+escitalopram,Escitalopram,cls_ssri,Cipralex;Lexapro,false,false,false,drug
+fluvoxamine,Fluvoxamine,cls_ssri,Faverin;Luvox,false,false,false,drug
+venlafaxine,Venlafaxine,cls_snri,Effexor,false,false,false,drug
+duloxetine,Duloxetine,cls_snri,Cymbalta,false,false,false,drug
+amitriptyline,Amitriptyline,cls_tca,Elavil;Tryptizol,false,false,false,drug
+mirtazapine,Mirtazapine,cls_other_ad,Remeron,false,false,false,drug
+trazodone,Trazodone,cls_other_ad,Desyrel;Trittico,false,false,false,drug
+bupropion,Bupropion,cls_other_ad,Wellbutrin;Zyban,false,false,false,drug
+lithium,Lithium,cls_mood,Priadel;Camcolit,false,true,false,drug
+haloperidol,Haloperidol,cls_antipsychotic,Haldol,false,false,false,drug
+quetiapine,Quetiapine,cls_antipsychotic,Seroquel,false,false,false,drug
+risperidone,Risperidone,cls_antipsychotic,Risperdal,false,false,false,drug
+olanzapine,Olanzapine,cls_antipsychotic,Zyprexa,false,false,false,drug
+clozapine,Clozapine,cls_antipsychotic,Clozaril,false,true,false,drug
+diazepam,Diazepam,cls_benzo,Valium,false,false,false,drug
+alprazolam,Alprazolam,cls_benzo,Xanax,false,false,false,drug
+lorazepam,Lorazepam,cls_benzo,Ativan,false,false,false,drug
+zolpidem,Zolpidem,cls_zdrug,Stilnox;Ambien,false,false,false,drug
+gabapentin,Gabapentin,cls_gabapentinoid,Neurontin,false,false,false,drug
+pregabalin,Pregabalin,cls_gabapentinoid,Lyrica,false,false,false,drug
+carbamazepine,Carbamazepine,cls_antiepileptic,Tegretol,false,true,false,drug
+phenytoin,Phenytoin,cls_antiepileptic,Epanutin;Dilantin,false,true,false,drug
+valproate,Valproate,cls_antiepileptic;cls_mood,Depakine;Epilim;Sodium valproate,false,false,false,drug
+lamotrigine,Lamotrigine,cls_antiepileptic,Lamictal,false,false,false,drug
+levetiracetam,Levetiracetam,cls_antiepileptic,Keppra,false,false,false,drug
+levodopa,Levodopa/carbidopa,cls_antiparkinson,Sinemet;Madopar,false,false,false,drug
+donepezil,Donepezil,cls_cholinesterase,Aricept,false,false,false,drug
+oxybutynin,Oxybutynin,cls_bladder_antimuscarinic,Ditropan,false,false,false,drug
+tolterodine,Tolterodine,cls_bladder_antimuscarinic,Detrusitol;Detrol,false,false,false,drug
+mirabegron,Mirabegron,cls_beta3,Betmiga;Myrbetriq,false,false,false,drug
+tamsulosin,Tamsulosin,cls_alpha_blocker,Flomax;Omnic,false,false,false,drug
+finasteride,Finasteride,cls_5ari,Proscar,false,false,false,drug
+paracetamol,Paracetamol,cls_simple_analgesic,Acetaminophen;Panadol;Tylenol;Adol;Calpol,false,false,false,drug
+ibuprofen,Ibuprofen,cls_nsaid,Brufen;Nurofen;Advil,false,false,false,drug
+diclofenac,Diclofenac,cls_nsaid,Voltaren;Cataflam,false,false,false,drug
+naproxen,Naproxen,cls_nsaid,Naprosyn;Aleve,false,false,false,drug
+celecoxib,Celecoxib,cls_nsaid,Celebrex,false,false,false,drug
+tramadol,Tramadol,cls_opioid,Tramal;Ultram,true,false,false,drug
+codeine,Codeine,cls_opioid;cls_antitussive,Codeine phosphate,true,false,false,drug
+morphine,Morphine,cls_opioid,MST;Oramorph,false,false,false,drug
+oxycodone,Oxycodone,cls_opioid,OxyContin;Oxynorm,false,false,false,drug
+fentanyl,Fentanyl,cls_opioid,Durogesic;Duragesic,false,false,false,drug
+methadone,Methadone,cls_opioid,Methadose,false,true,false,drug
+colchicine,Colchicine,cls_gout,Colcrys,false,true,false,drug
+allopurinol,Allopurinol,cls_gout,Zyloric;Zyloprim,false,false,false,drug
+azathioprine,Azathioprine,cls_immunosuppressant,Imuran,false,true,false,drug
+prednisolone,Prednisolone,cls_corticosteroid,Prednisone;Deltacortril,false,false,false,drug
+methotrexate,Methotrexate,cls_dmard,Methotrexate (weekly),false,true,false,drug
+clarithromycin,Clarithromycin,cls_macrolide,Klacid;Biaxin,false,false,false,drug
+erythromycin,Erythromycin,cls_macrolide,Erythrocin,false,false,false,drug
+azithromycin,Azithromycin,cls_macrolide,Zithromax;Azithral,false,false,false,drug
+ciprofloxacin,Ciprofloxacin,cls_fluoroquinolone,Ciprobay;Cipro;Ciproxin,false,false,false,drug
+levofloxacin,Levofloxacin,cls_fluoroquinolone,Tavanic;Levaquin,false,false,false,drug
+doxycycline,Doxycycline,cls_tetracycline,Vibramycin,false,false,false,drug
+amoxicillin,Amoxicillin,cls_penicillin,Amoxil,false,false,false,drug
+clavulanate,Clavulanic acid,cls_penicillin,Clavulanate,false,false,false,drug
+cotrimoxazole,Co-trimoxazole,cls_sulfonamide,Septrin;Bactrim;Trimethoprim/sulfamethoxazole,false,false,false,drug
+trimethoprim,Trimethoprim,cls_sulfonamide,Monotrim,false,false,false,drug
+metronidazole,Metronidazole,cls_nitroimidazole,Flagyl,false,false,false,drug
+nitrofurantoin,Nitrofurantoin,cls_antibacterial,Macrobid;Macrodantin,false,false,false,drug
+linezolid,Linezolid,cls_oxazolidinone,Zyvox,false,false,false,drug
+rifampicin,Rifampicin,cls_rifamycin,Rifampin;Rifadin,false,false,false,drug
+fluconazole,Fluconazole,cls_azole,Diflucan,false,false,false,drug
+itraconazole,Itraconazole,cls_azole,Sporanox,false,false,false,drug
+ritonavir,Ritonavir,cls_antiviral,Norvir,false,false,false,drug
+nirmatrelvir,Nirmatrelvir,cls_antiviral,,false,false,true,drug
+hydroxychloroquine,Hydroxychloroquine,cls_antimalarial,Plaquenil,false,false,false,drug
+salbutamol,Salbutamol,cls_bronchodilator,Ventolin;Albuterol,false,false,false,drug
+theophylline,Theophylline,cls_methylxanthine,Uniphyllin;Theo-Dur,false,true,false,drug
+diphenhydramine,Diphenhydramine,cls_sedating_ah,Benadryl;Nytol,false,false,false,drug
+chlorphenamine,Chlorphenamine,cls_sedating_ah,Chlorpheniramine;Piriton,false,false,false,drug
+cetirizine,Cetirizine,cls_nonsedating_ah,Zyrtec,false,false,false,drug
+loratadine,Loratadine,cls_nonsedating_ah,Claritin;Clarityne,false,false,false,drug
+pseudoephedrine,Pseudoephedrine,cls_decongestant,Sudafed,false,false,false,drug
+dextromethorphan,Dextromethorphan,cls_antitussive,DXM;Robitussin DM,false,false,false,drug
+levothyroxine,Levothyroxine,cls_thyroid,Euthyrox;Eltroxin;Synthroid,false,true,false,drug
+calcium_carbonate,Calcium carbonate,cls_mineral,Calcium;Rennie;Tums,false,false,false,drug
+ferrous_sulfate,Ferrous sulfate,cls_mineral,Iron tablets;Ferrograd,false,false,false,drug
+antacid_almg,Aluminium/magnesium antacid,cls_mineral,Maalox;Mylanta;Gaviscon,false,false,false,drug
+potassium_chloride,Potassium chloride,cls_mineral,Slow-K;Sando-K,false,false,false,drug
+alendronate,Alendronate,cls_bisphosphonate,Fosamax,false,false,false,drug
+ethinylestradiol,Combined oral contraceptive,cls_hormone,Ethinylestradiol/levonorgestrel;Microgynon;Yasmin;The pill,false,false,true,drug
+tamoxifen,Tamoxifen,cls_serm,Nolvadex,true,false,true,drug
+st_johns_wort,St John's wort,cls_herbal,Hypericum,false,false,false,herbal
+caffeine,Caffeine,cls_stimulant,,false,false,false,drug
+grapefruit,Grapefruit juice,cls_exposure,Grapefruit,false,false,false,exposure
+smoking,Tobacco smoking,cls_exposure,Smoker;Cigarettes,false,false,false,exposure
+alcohol,Alcohol (regular use),cls_alcohol,Ethanol;Drinking,false,false,false,exposure

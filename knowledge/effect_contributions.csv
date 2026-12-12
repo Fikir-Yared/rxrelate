@@ -1,0 +1,230 @@
+drug,effect,weight,source
+amiodarone,fx_qt,3,CredibleMeds known risk
+citalopram,fx_qt,3,CredibleMeds known risk; FDA safety communication 2011
+escitalopram,fx_qt,3,CredibleMeds known risk
+clarithromycin,fx_qt,3,CredibleMeds known risk
+erythromycin,fx_qt,3,CredibleMeds known risk
+azithromycin,fx_qt,3,CredibleMeds known risk; FDA safety communication 2013
+ciprofloxacin,fx_qt,3,CredibleMeds known risk
+levofloxacin,fx_qt,3,CredibleMeds known risk
+haloperidol,fx_qt,3,CredibleMeds known risk
+methadone,fx_qt,3,CredibleMeds known risk
+domperidone,fx_qt,3,CredibleMeds known risk; EMA 2014
+ondansetron,fx_qt,3,CredibleMeds known risk
+hydroxychloroquine,fx_qt,3,CredibleMeds known risk
+fluconazole,fx_qt,3,CredibleMeds known risk
+donepezil,fx_qt,2,CredibleMeds
+quetiapine,fx_qt,2,CredibleMeds
+clozapine,fx_qt,2,CredibleMeds
+risperidone,fx_qt,1,CredibleMeds
+olanzapine,fx_qt,1,CredibleMeds
+venlafaxine,fx_qt,1,CredibleMeds
+mirtazapine,fx_qt,1,CredibleMeds
+trazodone,fx_qt,1,CredibleMeds
+amitriptyline,fx_qt,1,CredibleMeds conditional risk
+fluoxetine,fx_qt,1,CredibleMeds conditional risk
+sertraline,fx_qt,1,CredibleMeds conditional risk
+paroxetine,fx_qt,1,CredibleMeds conditional risk
+lithium,fx_qt,1,CredibleMeds
+tamoxifen,fx_qt,1,CredibleMeds
+metoclopramide,fx_qt,1,CredibleMeds
+tolterodine,fx_qt,1,CredibleMeds
+mirabegron,fx_qt,1,CredibleMeds
+itraconazole,fx_qt,1,CredibleMeds
+metronidazole,fx_qt,1,CredibleMeds
+ritonavir,fx_qt,1,CredibleMeds
+furosemide,fx_qt,1,CredibleMeds conditional (hypokalaemia)
+hydrochlorothiazide,fx_qt,1,CredibleMeds conditional (hypokalaemia)
+indapamide,fx_qt,1,CredibleMeds conditional (hypokalaemia)
+omeprazole,fx_qt,1,CredibleMeds conditional (hypomagnesaemia)
+esomeprazole,fx_qt,1,CredibleMeds conditional (hypomagnesaemia)
+pantoprazole,fx_qt,1,CredibleMeds conditional (hypomagnesaemia)
+famotidine,fx_qt,1,CredibleMeds conditional
+linezolid,fx_serotonin,3,Zyvox label (MAO inhibition)
+fluoxetine,fx_serotonin,2,FDA serotonin syndrome advisory
+paroxetine,fx_serotonin,2,FDA serotonin syndrome advisory
+sertraline,fx_serotonin,2,FDA serotonin syndrome advisory
+citalopram,fx_serotonin,2,FDA serotonin syndrome advisory
+escitalopram,fx_serotonin,2,FDA serotonin syndrome advisory
+fluvoxamine,fx_serotonin,2,FDA serotonin syndrome advisory
+venlafaxine,fx_serotonin,2,FDA serotonin syndrome advisory
+duloxetine,fx_serotonin,2,FDA serotonin syndrome advisory
+tramadol,fx_serotonin,2,Ultram label
+dextromethorphan,fx_serotonin,2,Product labels
+st_johns_wort,fx_serotonin,2,Published case series
+amitriptyline,fx_serotonin,1,Product label
+trazodone,fx_serotonin,1,Product label
+mirtazapine,fx_serotonin,1,Product label
+fentanyl,fx_serotonin,1,FDA opioid serotonin syndrome communication 2016
+methadone,fx_serotonin,1,FDA opioid serotonin syndrome communication 2016
+ondansetron,fx_serotonin,1,FDA 5-HT3 antagonist communication
+lithium,fx_serotonin,1,Product label
+warfarin,fx_bleeding,3,Coumadin label
+apixaban,fx_bleeding,3,Eliquis label
+rivaroxaban,fx_bleeding,3,Xarelto label
+dabigatran,fx_bleeding,3,Pradaxa label
+clopidogrel,fx_bleeding,2,Plavix label
+ticagrelor,fx_bleeding,2,Brilinta label
+aspirin,fx_bleeding,2,Product label
+ibuprofen,fx_bleeding,2,NSAID class labelling
+diclofenac,fx_bleeding,2,NSAID class labelling
+naproxen,fx_bleeding,2,NSAID class labelling
+celecoxib,fx_bleeding,1,Celebrex label
+fluoxetine,fx_bleeding,1,SSRI class labelling
+paroxetine,fx_bleeding,1,SSRI class labelling
+sertraline,fx_bleeding,1,SSRI class labelling
+citalopram,fx_bleeding,1,SSRI class labelling
+escitalopram,fx_bleeding,1,SSRI class labelling
+fluvoxamine,fx_bleeding,1,SSRI class labelling
+venlafaxine,fx_bleeding,1,SNRI class labelling
+duloxetine,fx_bleeding,1,SNRI class labelling
+prednisolone,fx_bleeding,1,GI bleeding with corticosteroids
+morphine,fx_cns,3,FDA boxed warning (opioids)
+oxycodone,fx_cns,3,FDA boxed warning (opioids)
+fentanyl,fx_cns,3,FDA boxed warning (opioids)
+methadone,fx_cns,3,FDA boxed warning (opioids)
+codeine,fx_cns,2,FDA boxed warning (opioids)
+tramadol,fx_cns,2,FDA boxed warning (opioids)
+diazepam,fx_cns,3,FDA boxed warning (benzodiazepines)
+alprazolam,fx_cns,3,FDA boxed warning (benzodiazepines)
+lorazepam,fx_cns,3,FDA boxed warning (benzodiazepines)
+zolpidem,fx_cns,2,Ambien label
+gabapentin,fx_cns,2,FDA 2019 gabapentinoid respiratory depression warning
+pregabalin,fx_cns,2,FDA 2019 gabapentinoid respiratory depression warning
+diphenhydramine,fx_cns,2,Product label
+chlorphenamine,fx_cns,1,Product label
+quetiapine,fx_cns,2,Seroquel label
+olanzapine,fx_cns,2,Zyprexa label
+clozapine,fx_cns,2,Clozaril label
+haloperidol,fx_cns,1,Haldol label
+risperidone,fx_cns,1,Risperdal label
+amitriptyline,fx_cns,1,Product label
+mirtazapine,fx_cns,1,Remeron label
+trazodone,fx_cns,1,Desyrel label
+carbamazepine,fx_cns,1,Tegretol label
+valproate,fx_cns,1,Depakote label
+alcohol,fx_cns,2,Opioid/benzodiazepine labelling
+lisinopril,fx_hyperk,2,ACE inhibitor labelling
+ramipril,fx_hyperk,2,ACE inhibitor labelling
+enalapril,fx_hyperk,2,ACE inhibitor labelling
+perindopril,fx_hyperk,2,ACE inhibitor labelling
+losartan,fx_hyperk,2,ARB labelling
+valsartan,fx_hyperk,2,ARB labelling
+candesartan,fx_hyperk,2,ARB labelling
+telmisartan,fx_hyperk,2,ARB labelling
+spironolactone,fx_hyperk,3,Aldactone label; RALES follow-up (Juurlink NEJM 2004)
+trimethoprim,fx_hyperk,2,Product label (ENaC blockade)
+cotrimoxazole,fx_hyperk,2,Product label (ENaC blockade)
+potassium_chloride,fx_hyperk,3,Product label
+ibuprofen,fx_hyperk,1,NSAID class labelling
+diclofenac,fx_hyperk,1,NSAID class labelling
+naproxen,fx_hyperk,1,NSAID class labelling
+celecoxib,fx_hyperk,1,NSAID class labelling
+amitriptyline,fx_acb,3,ACB scale (Boustani 2008; 2012 update)
+paroxetine,fx_acb,3,ACB scale
+diphenhydramine,fx_acb,3,ACB scale
+chlorphenamine,fx_acb,3,ACB scale
+oxybutynin,fx_acb,3,ACB scale
+tolterodine,fx_acb,3,ACB scale
+quetiapine,fx_acb,3,ACB scale
+olanzapine,fx_acb,3,ACB scale
+clozapine,fx_acb,3,ACB scale
+carbamazepine,fx_acb,2,ACB scale
+alprazolam,fx_acb,1,ACB scale
+diazepam,fx_acb,1,ACB scale
+cetirizine,fx_acb,1,ACB scale
+loratadine,fx_acb,1,ACB scale
+metoprolol,fx_acb,1,ACB scale
+furosemide,fx_acb,1,ACB scale
+warfarin,fx_acb,1,ACB scale
+digoxin,fx_acb,1,ACB scale
+haloperidol,fx_acb,1,ACB scale
+risperidone,fx_acb,1,ACB scale
+trazodone,fx_acb,1,ACB scale
+venlafaxine,fx_acb,1,ACB scale
+prednisolone,fx_acb,1,ACB scale
+codeine,fx_acb,1,ACB scale
+morphine,fx_acb,1,ACB scale
+fentanyl,fx_acb,1,ACB scale
+tramadol,fx_acb,1,ACB scale
+colchicine,fx_acb,1,ACB scale
+isosorbide_mononitrate,fx_acb,1,ACB scale
+nifedipine,fx_acb,1,ACB scale
+theophylline,fx_acb,1,ACB scale
+mirtazapine,fx_acb,1,ACB scale
+fluvoxamine,fx_acb,1,ACB scale
+tamsulosin,fx_falls,2,Flomax label (orthostasis)
+isosorbide_mononitrate,fx_falls,2,Nitrate labelling
+sildenafil,fx_falls,1,Viagra label
+amlodipine,fx_falls,1,Antihypertensive class
+nifedipine,fx_falls,1,Antihypertensive class
+diltiazem,fx_falls,1,Antihypertensive class
+verapamil,fx_falls,1,Antihypertensive class
+lisinopril,fx_falls,1,Antihypertensive class
+ramipril,fx_falls,1,Antihypertensive class
+enalapril,fx_falls,1,Antihypertensive class
+perindopril,fx_falls,1,Antihypertensive class
+losartan,fx_falls,1,Antihypertensive class
+valsartan,fx_falls,1,Antihypertensive class
+candesartan,fx_falls,1,Antihypertensive class
+telmisartan,fx_falls,1,Antihypertensive class
+hydrochlorothiazide,fx_falls,1,Antihypertensive class
+indapamide,fx_falls,1,Antihypertensive class
+furosemide,fx_falls,1,Antihypertensive class
+spironolactone,fx_falls,1,Antihypertensive class
+metoprolol,fx_falls,1,Antihypertensive class
+bisoprolol,fx_falls,1,Antihypertensive class
+carvedilol,fx_falls,2,Coreg label (alpha-blockade)
+propranolol,fx_falls,1,Antihypertensive class
+amitriptyline,fx_falls,2,STOPPFall
+quetiapine,fx_falls,2,STOPPFall
+olanzapine,fx_falls,1,STOPPFall
+risperidone,fx_falls,1,STOPPFall
+haloperidol,fx_falls,1,STOPPFall
+clozapine,fx_falls,2,STOPPFall
+trazodone,fx_falls,2,STOPPFall
+mirtazapine,fx_falls,1,STOPPFall
+diazepam,fx_falls,2,STOPPFall
+alprazolam,fx_falls,2,STOPPFall
+lorazepam,fx_falls,2,STOPPFall
+zolpidem,fx_falls,2,STOPPFall
+gabapentin,fx_falls,1,STOPPFall
+pregabalin,fx_falls,1,STOPPFall
+morphine,fx_falls,1,STOPPFall
+oxycodone,fx_falls,1,STOPPFall
+codeine,fx_falls,1,STOPPFall
+tramadol,fx_falls,1,STOPPFall
+levodopa,fx_falls,2,Sinemet label (orthostasis)
+diphenhydramine,fx_falls,1,STOPPFall
+alcohol,fx_falls,1,STOPPFall
+empagliflozin,fx_falls,1,Jardiance label (volume depletion)
+metoprolol,fx_brady,2,Product label
+bisoprolol,fx_brady,2,Product label
+carvedilol,fx_brady,2,Product label
+propranolol,fx_brady,2,Product label
+diltiazem,fx_brady,2,Product label
+verapamil,fx_brady,2,Product label
+digoxin,fx_brady,2,Lanoxin label
+amiodarone,fx_brady,2,Cordarone label
+donepezil,fx_brady,2,Aricept label
+hydrochlorothiazide,fx_hypona,2,Product label
+indapamide,fx_hypona,2,Product label
+carbamazepine,fx_hypona,3,Tegretol label
+fluoxetine,fx_hypona,1,SSRI class labelling
+paroxetine,fx_hypona,1,SSRI class labelling
+sertraline,fx_hypona,1,SSRI class labelling
+citalopram,fx_hypona,1,SSRI class labelling
+escitalopram,fx_hypona,1,SSRI class labelling
+fluvoxamine,fx_hypona,1,SSRI class labelling
+venlafaxine,fx_hypona,1,SNRI class labelling
+duloxetine,fx_hypona,1,SNRI class labelling
+tramadol,fx_hypona,1,FDA tramadol hyponatraemia labelling
+mirtazapine,fx_hypona,1,Product label
+furosemide,fx_hypona,1,Product label
+tramadol,fx_seizure,2,Ultram label
+bupropion,fx_seizure,2,Wellbutrin label
+theophylline,fx_seizure,2,Product label
+clozapine,fx_seizure,2,Clozaril label
+ciprofloxacin,fx_seizure,1,Fluoroquinolone labelling
+levofloxacin,fx_seizure,1,Fluoroquinolone labelling
+amitriptyline,fx_seizure,1,Product label

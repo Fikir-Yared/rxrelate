@@ -1,0 +1,86 @@
+id,name,parent,duplicate_alert
+cls_cardio,Cardiovascular agent,,false
+cls_statin,Statin (HMG-CoA reductase inhibitor),cls_cardio,true
+cls_ccb,Calcium channel blocker,cls_cardio,false
+cls_dhp_ccb,Dihydropyridine calcium channel blocker,cls_ccb,true
+cls_nondhp_ccb,Non-dihydropyridine calcium channel blocker,cls_ccb,true
+cls_raas,RAAS blocker,cls_cardio,false
+cls_acei,ACE inhibitor,cls_raas,true
+cls_arb,Angiotensin receptor blocker,cls_raas,true
+cls_diuretic,Diuretic,cls_cardio,false
+cls_thiazide,Thiazide / thiazide-like diuretic,cls_diuretic,false
+cls_loop,Loop diuretic,cls_diuretic,false
+cls_ksparing,Potassium-sparing diuretic / MRA,cls_diuretic,false
+cls_betablocker,Beta-blocker,cls_cardio,true
+cls_glycoside,Cardiac glycoside,cls_cardio,false
+cls_antiarrhythmic,Class III antiarrhythmic,cls_cardio,false
+cls_nitrate,Organic nitrate,cls_cardio,false
+cls_pde5,PDE-5 inhibitor,,false
+cls_antithrombotic,Antithrombotic,,false
+cls_anticoagulant,Anticoagulant,cls_antithrombotic,true
+cls_antiplatelet,Antiplatelet,cls_antithrombotic,false
+cls_antidiabetic,Antidiabetic,,false
+cls_sulfonylurea,Sulfonylurea,cls_antidiabetic,true
+cls_biguanide,Biguanide,cls_antidiabetic,false
+cls_insulin,Insulin,cls_antidiabetic,false
+cls_dpp4,DPP-4 inhibitor,cls_antidiabetic,false
+cls_sglt2,SGLT2 inhibitor,cls_antidiabetic,false
+cls_tzd,Thiazolidinedione,cls_antidiabetic,false
+cls_ppi,Proton pump inhibitor,,true
+cls_h2ra,H2 receptor antagonist,,false
+cls_antiemetic,Antiemetic / prokinetic,,false
+cls_laxative,Laxative,,false
+cls_antidiarrheal,Antidiarrheal,,false
+cls_antidepressant,Antidepressant,,false
+cls_ssri,SSRI,cls_antidepressant,true
+cls_snri,SNRI,cls_antidepressant,true
+cls_tca,Tricyclic antidepressant,cls_antidepressant,true
+cls_other_ad,Other antidepressant,cls_antidepressant,false
+cls_antipsychotic,Antipsychotic,,true
+cls_mood,Mood stabiliser,,false
+cls_benzo,Benzodiazepine,,true
+cls_zdrug,Z-drug hypnotic,,false
+cls_gabapentinoid,Gabapentinoid,,true
+cls_antiepileptic,Antiepileptic,,false
+cls_antiparkinson,Antiparkinson agent,,false
+cls_cholinesterase,Cholinesterase inhibitor,,false
+cls_bladder_antimuscarinic,Bladder antimuscarinic,,true
+cls_beta3,Beta-3 agonist,,false
+cls_alpha_blocker,Alpha-1 blocker,,false
+cls_5ari,5-alpha reductase inhibitor,,false
+cls_analgesic,Analgesic,,false
+cls_nsaid,NSAID,cls_analgesic,true
+cls_opioid,Opioid,cls_analgesic,true
+cls_simple_analgesic,Simple analgesic,cls_analgesic,false
+cls_gout,Gout / urate-lowering,,false
+cls_corticosteroid,Systemic corticosteroid,,false
+cls_immunosuppressant,Antimetabolite immunosuppressant,,false
+cls_antibacterial,Antibacterial,,false
+cls_macrolide,Macrolide,cls_antibacterial,true
+cls_fluoroquinolone,Fluoroquinolone,cls_antibacterial,true
+cls_penicillin,Penicillin,cls_antibacterial,false
+cls_tetracycline,Tetracycline,cls_antibacterial,false
+cls_sulfonamide,Sulfonamide / trimethoprim,cls_antibacterial,false
+cls_nitroimidazole,Nitroimidazole,cls_antibacterial,false
+cls_oxazolidinone,Oxazolidinone (MAO-inhibiting),cls_antibacterial,false
+cls_rifamycin,Rifamycin,cls_antibacterial,false
+cls_azole,Azole antifungal,,true
+cls_antiviral,Antiviral (protease inhibitor / booster),,false
+cls_antimalarial,Antimalarial / DMARD,,false
+cls_bronchodilator,Bronchodilator,,false
+cls_methylxanthine,Methylxanthine,cls_bronchodilator,false
+cls_antihistamine,Antihistamine,,false
+cls_sedating_ah,First-generation (sedating) antihistamine,cls_antihistamine,true
+cls_nonsedating_ah,Second-generation antihistamine,cls_antihistamine,false
+cls_decongestant,Sympathomimetic decongestant,,false
+cls_antitussive,Antitussive,,false
+cls_thyroid,Thyroid hormone,,false
+cls_mineral,Mineral / polyvalent cation,,false
+cls_bisphosphonate,Bisphosphonate,,false
+cls_hormone,Hormonal contraceptive,,false
+cls_serm,SERM (anti-oestrogen),,false
+cls_dmard,Antifolate DMARD,,false
+cls_herbal,Herbal product,,false
+cls_exposure,Lifestyle exposure,,false
+cls_alcohol,Alcohol,cls_exposure,false
+cls_stimulant,Stimulant,,false

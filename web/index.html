@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RxRelate: medication review</title>
+<meta name="description" content="A medication review that finds the problems two-drug interaction checkers miss. Runs entirely in your browser on Relate (WebAssembly); nothing leaves your device.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232e6b55'/><path d='M9 23V9h6a4 4 0 0 1 0 8H9m6 0 7 7m0-7-7 7' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="./" aria-label="RxRelate home">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2e6b55"/><path d="M9 23V9h6a4 4 0 0 1 0 8H9m6 0 7 7m0-7-7 7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>RxRelate</span>
+  </a>
+  <nav class="patients" id="patients" aria-label="Patients"></nav>
+  <div class="bar-end">
+    <span class="private"><i data-icon="lock" data-size="14"></i> Runs in this tab. Nothing leaves your device.</span>
+    <button class="hood-btn" id="hood-btn" aria-controls="hood"><i data-icon="hood" data-size="15"></i> Under the hood</button>
+  </div>
+</header>
+
+<main class="sheet">
+  <section class="chart" aria-label="Patient and medicines">
+    <h1 id="pt-name"></h1>
+    <p class="story" id="story"></p>
+    <div class="dx" id="dx"></div>
+
+    <h2 class="sub">Medicines</h2>
+    <div class="medchart" id="medchart">
+      <ol class="meds" id="meds"></ol>
+      <svg class="lanes" id="lanes" aria-hidden="true"></svg>
+    </div>
+    <div class="adder">
+      <i data-icon="plus" data-size="16"></i>
+      <input id="med-input" placeholder="Add a medicine: brand or generic, typos are fine" autocomplete="off" aria-label="Add a medicine">
+      <div class="dropdown" id="med-dd" role="listbox"></div>
+    </div>
+    <details class="life" id="life">
+      <summary>Lifestyle and supplements</summary>
+      <div class="toggles" id="toggles">
+        <label><input type="checkbox" data-p="p_smoking"> Smokes</label>
+        <label><input type="checkbox" data-p="p_grapefruit"> Grapefruit juice</label>
+        <label><input type="checkbox" data-p="p_alcohol"> Drinks regularly</label>
+        <label><input type="checkbox" data-p="p_st_johns_wort"> St John's wort</label>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" aria-label="Review">
+    <div class="verdict" id="verdict"></div>
+    <div class="ask">
+      <i data-icon="search" data-size="17"></i>
+      <input id="sym-input" placeholder="The patient reports a new symptom… e.g. muscle pain, dizzy, confused" aria-label="Symptom">
+    </div>
+    <div id="symptom"></div>
+    <ol class="findings" id="findings"></ol>
+  </section>
+</main>
+
+<footer class="foot">
+  Decision-support prototype for pharmacists and prescribers. It is not a medical device and does not replace professional judgement. Every finding cites its source.
+  Built on <a href="https://relatedb.ai" target="_blank" rel="noopener">Relate</a> by Neo4j.
+</footer>
+
+<aside class="hood" id="hood" aria-hidden="true" aria-label="Under the hood">
+  <div class="hood-head">
+    <h2>Under the hood</h2>
+    <button class="icon-btn" id="hood-close" aria-label="Close"><i data-icon="x" data-size="18"></i></button>
+  </div>
+  <div class="hood-body">
+    <p class="engine" id="engine"></p>
+    <h3>This patient as a graph</h3>
+    <div id="cy"></div>
+    <p class="note" id="graphnote">Patient, products, ingredients, then the pathways, effects and conditions that link them.</p>
+    <h3>Queries that produced this review</h3>
+    <p class="note">The six checks are Cypher stored inside the graph as <code>(:Lens)</code> nodes, so the browser and the Python tools run exactly the same queries.</p>
+    <div id="qlog"></div>
+    <h3>Ask the graph</h3>
+    <select id="cy-examples" aria-label="Example queries"></select>
+    <textarea id="cy-input" rows="4" spellcheck="false" aria-label="Cypher query"></textarea>
+    <button class="btn" id="cy-go">Run read-only</button>
+    <div id="cy-out"></div>
+    <h3>What the graph contains</h3>
+    <div id="about"></div>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<div id="loading" class="loading"><div class="pulse"></div><p id="loading-text">Starting Relate…</p></div>
+
+<script src="vendor/cytoscape.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

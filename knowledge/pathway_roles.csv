@@ -1,0 +1,178 @@
+drug,pathway,role,level,route,source
+simvastatin,CYP3A4,substrate,sensitive,clearance,FDA DDI table; Zocor label
+atorvastatin,CYP3A4,substrate,moderate,clearance,FDA DDI table; Lipitor label
+amlodipine,CYP3A4,substrate,moderate,clearance,Norvasc label; Gandhi et al. JAMA 2013
+nifedipine,CYP3A4,substrate,moderate,clearance,Adalat label
+diltiazem,CYP3A4,substrate,minor,clearance,Cardizem label
+verapamil,CYP3A4,substrate,minor,clearance,Calan label
+sildenafil,CYP3A4,substrate,moderate,clearance,Viagra label
+apixaban,CYP3A4,substrate,moderate,clearance,Eliquis label
+rivaroxaban,CYP3A4,substrate,moderate,clearance,FDA DDI table; Xarelto label
+ticagrelor,CYP3A4,substrate,sensitive,clearance,Brilinta label
+quetiapine,CYP3A4,substrate,sensitive,clearance,Seroquel label
+alprazolam,CYP3A4,substrate,moderate,clearance,FDA DDI table
+diazepam,CYP3A4,substrate,minor,clearance,Valium label
+zolpidem,CYP3A4,substrate,moderate,clearance,Ambien label
+trazodone,CYP3A4,substrate,moderate,clearance,Desyrel label
+oxycodone,CYP3A4,substrate,moderate,clearance,OxyContin label (boxed warning)
+fentanyl,CYP3A4,substrate,sensitive,clearance,Duragesic label (boxed warning)
+methadone,CYP3A4,substrate,moderate,clearance,Methadone label
+tramadol,CYP3A4,substrate,minor,clearance,Ultram label
+colchicine,CYP3A4,substrate,sensitive,clearance,FDA DDI table; Colcrys label
+prednisolone,CYP3A4,substrate,minor,clearance,Product label
+ethinylestradiol,CYP3A4,substrate,moderate,clearance,Combined oral contraceptive labels
+domperidone,CYP3A4,substrate,sensitive,clearance,Motilium SmPC
+haloperidol,CYP3A4,substrate,minor,clearance,Haldol label
+carbamazepine,CYP3A4,substrate,moderate,clearance,Tegretol label
+nirmatrelvir,CYP3A4,substrate,moderate,clearance,Paxlovid label
+tamsulosin,CYP3A4,substrate,moderate,clearance,Flomax label
+oxybutynin,CYP3A4,substrate,minor,clearance,Ditropan label
+citalopram,CYP3A4,substrate,minor,clearance,Celexa label
+escitalopram,CYP3A4,substrate,minor,clearance,Lexapro label
+mirtazapine,CYP3A4,substrate,minor,clearance,Remeron label
+donepezil,CYP3A4,substrate,minor,clearance,Aricept label
+ondansetron,CYP3A4,substrate,minor,clearance,Zofran label
+clarithromycin,CYP3A4,inhibitor,strong,,FDA DDI table
+itraconazole,CYP3A4,inhibitor,strong,,FDA DDI table
+ritonavir,CYP3A4,inhibitor,strong,,FDA DDI table
+erythromycin,CYP3A4,inhibitor,moderate,,FDA DDI table
+fluconazole,CYP3A4,inhibitor,moderate,,FDA DDI table
+diltiazem,CYP3A4,inhibitor,moderate,,FDA DDI table
+verapamil,CYP3A4,inhibitor,moderate,,FDA DDI table
+grapefruit,CYP3A4,inhibitor,moderate,,FDA DDI table
+amiodarone,CYP3A4,inhibitor,weak,,Zocor label (simvastatin dose cap)
+amlodipine,CYP3A4,inhibitor,weak,,Zocor label (simvastatin dose cap)
+ticagrelor,CYP3A4,inhibitor,weak,,Brilinta label
+fluvoxamine,CYP3A4,inhibitor,weak,,Luvox label
+rifampicin,CYP3A4,inducer,strong,,FDA DDI table
+carbamazepine,CYP3A4,inducer,strong,,FDA DDI table
+phenytoin,CYP3A4,inducer,strong,,FDA DDI table
+st_johns_wort,CYP3A4,inducer,strong,,FDA DDI table
+metoprolol,CYP2D6,substrate,moderate,clearance,FDA DDI table
+carvedilol,CYP2D6,substrate,minor,clearance,Coreg label
+propranolol,CYP2D6,substrate,minor,clearance,FDA DDI table
+venlafaxine,CYP2D6,substrate,moderate,clearance,FDA DDI table
+tolterodine,CYP2D6,substrate,sensitive,clearance,FDA DDI table
+dextromethorphan,CYP2D6,substrate,sensitive,clearance,FDA DDI table
+amitriptyline,CYP2D6,substrate,moderate,clearance,FDA DDI table
+risperidone,CYP2D6,substrate,moderate,clearance,Risperdal label
+metoclopramide,CYP2D6,substrate,moderate,clearance,Reglan label
+haloperidol,CYP2D6,substrate,minor,clearance,Haldol label
+donepezil,CYP2D6,substrate,minor,clearance,Aricept label
+tamsulosin,CYP2D6,substrate,minor,clearance,Flomax label
+duloxetine,CYP2D6,substrate,minor,clearance,Cymbalta label
+tramadol,CYP2D6,substrate,moderate,activation,FDA DDI table; Ultram label (O-desmethyltramadol)
+codeine,CYP2D6,substrate,moderate,activation,FDA safety communication (codeine to morphine)
+tamoxifen,CYP2D6,substrate,sensitive,activation,Tamoxifen label; CPIC guideline (endoxifen)
+fluoxetine,CYP2D6,inhibitor,strong,,FDA DDI table
+paroxetine,CYP2D6,inhibitor,strong,,FDA DDI table
+bupropion,CYP2D6,inhibitor,strong,,FDA DDI table
+duloxetine,CYP2D6,inhibitor,moderate,,FDA DDI table
+mirabegron,CYP2D6,inhibitor,moderate,,FDA DDI table
+sertraline,CYP2D6,inhibitor,weak,,Zoloft label
+diphenhydramine,CYP2D6,inhibitor,weak,,Flockhart table
+amiodarone,CYP2D6,inhibitor,weak,,Flockhart table
+hydroxychloroquine,CYP2D6,inhibitor,weak,,Plaquenil label
+celecoxib,CYP2D6,inhibitor,weak,,Celebrex label
+citalopram,CYP2D6,inhibitor,weak,,Celexa label
+escitalopram,CYP2D6,inhibitor,weak,,Lexapro label
+warfarin,CYP2C9,substrate,sensitive,clearance,FDA DDI table; Coumadin label
+phenytoin,CYP2C9,substrate,moderate,clearance,Dilantin label
+glimepiride,CYP2C9,substrate,moderate,clearance,Amaryl label
+gliclazide,CYP2C9,substrate,moderate,clearance,Diamicron SmPC
+celecoxib,CYP2C9,substrate,moderate,clearance,FDA DDI table
+ibuprofen,CYP2C9,substrate,minor,clearance,Flockhart table
+diclofenac,CYP2C9,substrate,minor,clearance,Flockhart table
+naproxen,CYP2C9,substrate,minor,clearance,Flockhart table
+fluconazole,CYP2C9,inhibitor,moderate,,FDA DDI table
+amiodarone,CYP2C9,inhibitor,moderate,,FDA DDI table; Coumadin label
+cotrimoxazole,CYP2C9,inhibitor,moderate,,Coumadin label (sulfamethoxazole)
+metronidazole,CYP2C9,inhibitor,moderate,,Coumadin label
+valproate,CYP2C9,inhibitor,weak,,Depakote label
+rifampicin,CYP2C9,inducer,moderate,,FDA DDI table
+carbamazepine,CYP2C9,inducer,moderate,,Coumadin label
+phenytoin,CYP2C9,inducer,weak,,Coumadin label
+clopidogrel,CYP2C19,substrate,sensitive,activation,Plavix label (boxed warning)
+citalopram,CYP2C19,substrate,moderate,clearance,Celexa label (20 mg cap with 2C19 inhibitors)
+escitalopram,CYP2C19,substrate,moderate,clearance,Lexapro label
+diazepam,CYP2C19,substrate,moderate,clearance,Valium label
+amitriptyline,CYP2C19,substrate,minor,clearance,CPIC TCA guideline
+sertraline,CYP2C19,substrate,minor,clearance,Zoloft label
+fluvoxamine,CYP2C19,inhibitor,strong,,FDA DDI table
+fluconazole,CYP2C19,inhibitor,strong,,FDA DDI table
+omeprazole,CYP2C19,inhibitor,moderate,,FDA DDI table; Plavix label
+esomeprazole,CYP2C19,inhibitor,moderate,,FDA DDI table; Plavix label
+fluoxetine,CYP2C19,inhibitor,moderate,,FDA DDI table
+rifampicin,CYP2C19,inducer,strong,,FDA DDI table
+theophylline,CYP1A2,substrate,moderate,clearance,FDA DDI table
+clozapine,CYP1A2,substrate,moderate,clearance,FDA DDI table
+duloxetine,CYP1A2,substrate,sensitive,clearance,FDA DDI table
+olanzapine,CYP1A2,substrate,moderate,clearance,Zyprexa label
+caffeine,CYP1A2,substrate,minor,clearance,FDA DDI table
+ciprofloxacin,CYP1A2,inhibitor,strong,,FDA DDI table
+fluvoxamine,CYP1A2,inhibitor,strong,,FDA DDI table
+ethinylestradiol,CYP1A2,inhibitor,weak,,FDA DDI table
+smoking,CYP1A2,inducer,moderate,,FDA DDI table
+digoxin,PGP,substrate,sensitive,clearance,FDA DDI table; Lanoxin label
+dabigatran,PGP,substrate,moderate,clearance,Pradaxa label
+colchicine,PGP,substrate,sensitive,clearance,Colcrys label
+apixaban,PGP,substrate,minor,clearance,Eliquis label
+rivaroxaban,PGP,substrate,minor,clearance,Xarelto label
+amiodarone,PGP,inhibitor,moderate,,FDA DDI table
+verapamil,PGP,inhibitor,moderate,,FDA DDI table
+clarithromycin,PGP,inhibitor,moderate,,FDA DDI table
+itraconazole,PGP,inhibitor,moderate,,FDA DDI table
+ritonavir,PGP,inhibitor,moderate,,FDA DDI table
+erythromycin,PGP,inhibitor,weak,,Flockhart table
+diltiazem,PGP,inhibitor,weak,,Lanoxin label
+ticagrelor,PGP,inhibitor,weak,,Brilinta label
+carvedilol,PGP,inhibitor,weak,,Lanoxin label
+azithromycin,PGP,inhibitor,weak,,Lanoxin label
+rifampicin,PGP,inducer,strong,,FDA DDI table
+st_johns_wort,PGP,inducer,strong,,FDA DDI table
+carbamazepine,PGP,inducer,moderate,,FDA DDI table
+phenytoin,PGP,inducer,moderate,,FDA DDI table
+lamotrigine,UGT,substrate,sensitive,clearance,Lamictal label
+valproate,UGT,inhibitor,moderate,,Lamictal label (halve dose with valproate)
+ethinylestradiol,UGT,inducer,moderate,,Lamictal label (estrogen-containing contraceptives)
+rifampicin,UGT,inducer,moderate,,Lamictal label
+carbamazepine,UGT,inducer,moderate,,Lamictal label
+phenytoin,UGT,inducer,moderate,,Lamictal label
+azathioprine,XO,substrate,sensitive,clearance,Imuran label
+allopurinol,XO,inhibitor,strong,,Zyloprim label
+lithium,RENAL_LI,substrate,sensitive,clearance,Lithium label
+hydrochlorothiazide,RENAL_LI,inhibitor,strong,,Lithium label
+indapamide,RENAL_LI,inhibitor,strong,,Lithium label
+lisinopril,RENAL_LI,inhibitor,moderate,,Lithium label
+ramipril,RENAL_LI,inhibitor,moderate,,Lithium label
+enalapril,RENAL_LI,inhibitor,moderate,,Lithium label
+perindopril,RENAL_LI,inhibitor,moderate,,Lithium label
+losartan,RENAL_LI,inhibitor,moderate,,Lithium label
+valsartan,RENAL_LI,inhibitor,moderate,,Lithium label
+candesartan,RENAL_LI,inhibitor,moderate,,Lithium label
+telmisartan,RENAL_LI,inhibitor,moderate,,Lithium label
+ibuprofen,RENAL_LI,inhibitor,moderate,,Lithium label
+diclofenac,RENAL_LI,inhibitor,moderate,,Lithium label
+naproxen,RENAL_LI,inhibitor,moderate,,Lithium label
+celecoxib,RENAL_LI,inhibitor,moderate,,Lithium label
+furosemide,RENAL_LI,inhibitor,weak,,Lithium label
+methotrexate,RENAL_OAT,substrate,moderate,clearance,Methotrexate label
+ibuprofen,RENAL_OAT,inhibitor,weak,,Methotrexate label
+diclofenac,RENAL_OAT,inhibitor,weak,,Methotrexate label
+naproxen,RENAL_OAT,inhibitor,weak,,Methotrexate label
+omeprazole,RENAL_OAT,inhibitor,weak,,Methotrexate label (high dose)
+amoxicillin,RENAL_OAT,inhibitor,weak,,Methotrexate label
+ciprofloxacin,CHELATION,substrate,sensitive,absorption,Cipro label
+levofloxacin,CHELATION,substrate,moderate,absorption,Levaquin label
+doxycycline,CHELATION,substrate,moderate,absorption,Vibramycin label
+levothyroxine,CHELATION,substrate,moderate,absorption,Synthroid label
+alendronate,CHELATION,substrate,moderate,absorption,Fosamax label
+calcium_carbonate,CHELATION,inhibitor,moderate,,Cipro/Synthroid labels
+ferrous_sulfate,CHELATION,inhibitor,moderate,,Cipro/Synthroid labels
+antacid_almg,CHELATION,inhibitor,moderate,,Cipro label
+itraconazole,ACID,substrate,moderate,absorption,Sporanox capsule label
+levothyroxine,ACID,substrate,minor,absorption,Synthroid label
+omeprazole,ACID,inhibitor,moderate,,Sporanox label
+esomeprazole,ACID,inhibitor,moderate,,Sporanox label
+pantoprazole,ACID,inhibitor,moderate,,Sporanox label
+famotidine,ACID,inhibitor,weak,,Sporanox label

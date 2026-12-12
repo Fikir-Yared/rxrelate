@@ -1,0 +1,104 @@
+drug,condition,frequency,cascade,source
+amlodipine,c_peripheral_edema,common,true,Norvasc label; ThinkCascades (McCarthy 2022)
+nifedipine,c_peripheral_edema,common,true,Adalat label; ThinkCascades
+gabapentin,c_peripheral_edema,common,true,Neurontin label; Read et al. 2021
+pregabalin,c_peripheral_edema,common,true,Lyrica label
+pioglitazone,c_edema,common,true,Actos label (boxed warning HF)
+ibuprofen,c_edema,uncommon,true,NSAID class labelling
+diclofenac,c_edema,uncommon,true,NSAID class labelling
+naproxen,c_edema,uncommon,true,NSAID class labelling
+lisinopril,c_dry_cough,common,true,ACE inhibitor labelling; Rochon & Gurwitz BMJ 1997
+ramipril,c_dry_cough,common,true,ACE inhibitor labelling
+enalapril,c_dry_cough,common,true,ACE inhibitor labelling
+perindopril,c_dry_cough,common,true,ACE inhibitor labelling
+ibuprofen,c_hypertension,common,true,Rochon & Gurwitz BMJ 1997 (NSAID -> antihypertensive)
+diclofenac,c_hypertension,common,true,NSAID class labelling
+naproxen,c_hypertension,common,true,NSAID class labelling
+celecoxib,c_hypertension,common,true,NSAID class labelling
+pseudoephedrine,c_hypertension,common,true,Product label
+venlafaxine,c_hypertension,uncommon,true,Effexor label
+ibuprofen,c_gerd,common,true,NSAID class labelling
+diclofenac,c_gerd,common,true,NSAID class labelling
+naproxen,c_gerd,common,true,NSAID class labelling
+aspirin,c_gerd,common,true,Product label
+prednisolone,c_gerd,common,true,Product label
+alendronate,c_gerd,common,true,Fosamax label
+metoclopramide,c_drug_parkinsonism,common,true,Reglan boxed warning; Rochon & Gurwitz BMJ 1997
+haloperidol,c_drug_parkinsonism,common,true,Haldol label; ThinkCascades
+risperidone,c_drug_parkinsonism,common,true,Risperdal label; ThinkCascades
+olanzapine,c_drug_parkinsonism,uncommon,true,Zyprexa label
+donepezil,c_urinary_incontinence,common,true,Gill et al. Arch Intern Med 2005; ThinkCascades
+hydrochlorothiazide,c_gout,common,true,Product label; ThinkCascades
+indapamide,c_gout,common,true,Product label
+furosemide,c_gout,common,true,Product label
+hydrochlorothiazide,c_hypokalemia,common,true,Product label
+indapamide,c_hypokalemia,common,true,Product label
+furosemide,c_hypokalemia,common,true,Product label
+amiodarone,c_hypothyroidism,common,true,Cordarone label
+lithium,c_hypothyroidism,common,true,Lithium label
+lithium,c_agitation,common,false,Lithium label (tremor)
+prednisolone,c_hyperglycemia,common,true,Product label
+quetiapine,c_hyperglycemia,common,true,Seroquel label
+olanzapine,c_hyperglycemia,common,true,Zyprexa label
+clozapine,c_hyperglycemia,common,true,Clozaril label
+prednisolone,c_insomnia,common,true,Product label
+fluoxetine,c_insomnia,common,true,Prozac label
+sertraline,c_insomnia,common,true,Zoloft label
+citalopram,c_insomnia,common,true,Celexa label
+escitalopram,c_insomnia,common,true,Lexapro label
+venlafaxine,c_insomnia,common,true,Effexor label
+bupropion,c_insomnia,common,true,Wellbutrin label
+pseudoephedrine,c_insomnia,common,true,Product label
+theophylline,c_insomnia,common,true,Product label
+simvastatin,c_myalgia,common,true,Zocor label
+atorvastatin,c_myalgia,common,true,Lipitor label
+rosuvastatin,c_myalgia,uncommon,true,Crestor label
+pravastatin,c_myalgia,uncommon,true,Pravachol label
+colchicine,c_myalgia,uncommon,true,Colcrys label (myopathy)
+morphine,c_constipation,common,expected,Opioid labelling
+oxycodone,c_constipation,common,expected,Opioid labelling
+codeine,c_constipation,common,expected,Opioid labelling
+tramadol,c_constipation,common,expected,Opioid labelling
+fentanyl,c_constipation,common,expected,Opioid labelling
+methadone,c_constipation,common,expected,Opioid labelling
+ferrous_sulfate,c_constipation,common,true,Product label
+calcium_carbonate,c_constipation,common,true,Product label
+verapamil,c_constipation,common,true,Calan label
+amitriptyline,c_constipation,common,true,Product label
+oxybutynin,c_constipation,common,true,Product label
+clozapine,c_constipation,common,true,Clozaril label (gastrointestinal hypomotility)
+ondansetron,c_constipation,common,true,Zofran label
+morphine,c_nausea,common,true,Opioid labelling
+oxycodone,c_nausea,common,true,Opioid labelling
+codeine,c_nausea,common,true,Opioid labelling
+tramadol,c_nausea,common,true,Opioid labelling
+levodopa,c_nausea,common,true,Sinemet label; Rochon & Gurwitz (levodopa -> metoclopramide)
+donepezil,c_nausea,common,true,Aricept label
+metformin,c_nausea,common,true,Glucophage label
+erythromycin,c_nausea,common,true,Product label
+metformin,c_diarrhea,common,true,Glucophage label
+clarithromycin,c_diarrhea,common,true,Product label
+amoxicillin,c_diarrhea,common,true,Product label
+clavulanate,c_diarrhea,common,true,Augmentin label
+ciprofloxacin,c_diarrhea,common,true,Product label
+donepezil,c_diarrhea,common,true,Aricept label
+omeprazole,c_hypomagnesemia,uncommon,false,FDA PPI safety communication 2011
+esomeprazole,c_hypomagnesemia,uncommon,false,FDA PPI safety communication 2011
+diphenhydramine,c_urinary_retention,common,true,Product label
+chlorphenamine,c_urinary_retention,common,true,Product label
+amitriptyline,c_urinary_retention,common,true,Product label
+oxybutynin,c_urinary_retention,common,true,Product label
+pseudoephedrine,c_urinary_retention,uncommon,true,Product label
+tamsulosin,c_dizziness,common,true,Flomax label
+gabapentin,c_dizziness,common,true,Neurontin label
+pregabalin,c_dizziness,common,true,Lyrica label
+carbamazepine,c_dizziness,common,true,Tegretol label
+isosorbide_mononitrate,c_headache,common,true,Nitrate labelling
+sildenafil,c_headache,common,true,Viagra label
+spironolactone,c_gynecomastia,common,false,Aldactone label
+ciprofloxacin,c_tendinopathy,uncommon,true,FDA fluoroquinolone boxed warning
+levofloxacin,c_tendinopathy,uncommon,true,FDA fluoroquinolone boxed warning
+lamotrigine,c_rash,uncommon,false,Lamictal boxed warning
+quetiapine,c_weight_gain,common,false,Seroquel label
+olanzapine,c_weight_gain,common,false,Zyprexa label
+mirtazapine,c_weight_gain,common,false,Remeron label

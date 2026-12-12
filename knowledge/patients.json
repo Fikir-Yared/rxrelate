@@ -1,0 +1,106 @@
+[
+  {
+    "id": "pt_fatima",
+    "name": "Margaret, 79",
+    "age": 79,
+    "sex": "F",
+    "story": "Lives alone. Seen by a cardiologist, a GP and an orthopaedic surgeon; buys sleep tablets and painkillers over the counter. A walk-in clinic just prescribed Klacid for a chest infection.",
+    "conditions": [
+      "c_hypertension",
+      "c_af",
+      "c_osteoarthritis",
+      "c_ckd",
+      "c_falls_history",
+      "c_resp_infection"
+    ],
+    "products": [
+      "p_exforge",
+      "p_furosemide",
+      "p_warfarin",
+      "p_simvastatin",
+      "p_ibuprofen",
+      "p_panadol_night",
+      "p_paracetamol",
+      "p_clarithromycin"
+    ]
+  },
+  {
+    "id": "pt_sara",
+    "name": "Linda, 52",
+    "age": 52,
+    "sex": "F",
+    "story": "On tamoxifen after ER-positive breast cancer. Her psychiatrist started paroxetine for depression and hot flushes; her GP added tramadol for back pain.",
+    "conditions": [
+      "c_breast_cancer",
+      "c_depression",
+      "c_pain"
+    ],
+    "products": [
+      "p_tamoxifen",
+      "p_paroxetine",
+      "p_tramadol",
+      "p_omeprazole"
+    ]
+  },
+  {
+    "id": "pt_hanna",
+    "name": "Emily, 27",
+    "age": 27,
+    "sex": "F",
+    "story": "Started TB treatment at a district clinic. Has epilepsy controlled on lamotrigine and uses the combined pill. Three prescribers, three clinics, no shared record.",
+    "conditions": [
+      "c_tb",
+      "c_epilepsy",
+      "c_contraception"
+    ],
+    "products": [
+      "p_rifampicin",
+      "p_lamotrigine",
+      "p_ethinylestradiol"
+    ]
+  },
+  {
+    "id": "pt_kebede",
+    "name": "Robert, 74",
+    "age": 74,
+    "sex": "M",
+    "story": "Parkinson's disease and early dementia. Each new symptom got a new prescription: nausea, then leaking urine, then a cough.",
+    "conditions": [
+      "c_parkinsonism",
+      "c_dementia",
+      "c_hypertension",
+      "c_bph"
+    ],
+    "products": [
+      "p_levodopa",
+      "p_metoclopramide",
+      "p_donepezil",
+      "p_oxybutynin",
+      "p_lisinopril",
+      "p_dextromethorphan",
+      "p_fluoxetine"
+    ]
+  },
+  {
+    "id": "pt_omar",
+    "name": "James, 66",
+    "age": 66,
+    "sex": "M",
+    "story": "Tested positive for COVID-19 this morning; eligible for Paxlovid. Has coronary disease and AF and takes six regular medicines.",
+    "conditions": [
+      "c_covid",
+      "c_angina",
+      "c_af",
+      "c_hyperlipidemia",
+      "c_insomnia"
+    ],
+    "products": [
+      "p_simvastatin",
+      "p_apixaban",
+      "p_amlodipine",
+      "p_metoprolol",
+      "p_alprazolam",
+      "p_paxlovid"
+    ]
+  }
+]
